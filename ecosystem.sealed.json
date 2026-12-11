@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-marketing-import-validator",
+  "iv": "Rt9V4lTsHpmoOXKG",
+  "authTag": "PwHERzQ4yE5FpeNmXDJjUg",
+  "ciphertext": "-E-aT3TI8kWzbYtJPcjiwOIgksp88ZgKwPv47oSfIy_oTsrE-16E4x5smdZNLwg1tlb1pz5iGQNcFnHi8gSfcl1k58TEPdwNXRFaA9RW9SyOF6-eVgd9m095hdzK03sC99seatmk3JqCd0A1n2B3nEVglkXEQTaMv1ulJm7_ot35BJYqK6BXAmdAf5P2Syk8Y0sQDkI81L3NzTOqHClLHij5ORGE2CGM3MpFs_LSH-YhWViJObV3ee1tPKoRLroERWs5VLf0YtqQ8w6x7TS1cg0kkKxEcaYFzlmYPC7S5tzbcosrWsUZhFYKIDghMBgWEGtZExlYxEcfwOMX018jkLzzOXQq66DJ3ELoWFStgp0yJz4bAo9517yLBzQ_b1TUvPVHOWs8gOCHmod4iFfNYM_MYcA4JExeWZjx1bkJ4_KM8zYZqxMBpcpJk0LbiONhDo3J1o9Vb7epRvm5hfyAOyi8DqnuEKS67kQAKjnHNTdMuZVYXsTovKC-GRUmlYioDzHkoyxjz8PAyIFWbSX-PnDwI-GA4vov2bvyTzn2nfD6dfLalyRIGg-39GOCz9BamS8H_K49KlqHKR2PQygw_mXtpdZyQqYfTm9jpKZnsVG4PYBcqcjp5-n6Mf60uUcfcSvCFJcHRVieJpuHipv8sZX1u-ATdOxoOgCEkCJpeAlznx_KaBof_SdLPg2HeYAfW1eVfXN4PF90K8wzYTaiopzWxNc1C4u_cpFCGJXuiv2dIh6cuECrUqV33YsRwmyuuBIxvAlPEzFScorpi93C8w",
+  "encryptedAt": "2026-12-11T09:49:46.372Z"
+}
